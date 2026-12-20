@@ -9,7 +9,6 @@ I build Telegram bots, responsive websites, and practical automation tools. I fo
 | Project | What it does |
 | --- | --- |
 | **Schedule assistant** | Telegram bot with day/week schedules, change notifications, and an admin dashboard report. |
-| **Clinic website concept** | Responsive redesign with branch selection, searchable prices, and a test appointment form. |
 
 ## Tech stack
 
@@ -36,7 +35,6 @@ Open to website, bot, and automation projects.
 | Проєкт | Можливості |
 | --- | --- |
 | **Помічник з розкладом** | Telegram-бот із розкладом на день і тиждень, сповіщеннями про зміни та звітом адміністратора. |
-| **Концепт сайту клініки** | Адаптивний редизайн із вибором філії, пошуком цін і тестовою формою запису. |
 
 ### Технології
 
